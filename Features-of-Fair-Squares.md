@@ -44,5 +44,16 @@ Bidding on a house does not take into account bids outside the blockchain. A bid
   - **Time of capital bonded**: People that have bonded their capital at first are able to get in fist.
   - **Diversity**: bigger investors are welcome, but we want the smaller investors need to fill up the spots too
   - Not more than **X** investors as that would make decision-making over a house hard.  
-- Place a bid on-chain. 
+- Place a bid on-chain.
+
+Scenario's will be outlined in the feature issues.
+
+## Renting
+
+Registering for a rental can be done via another interface. Tenants can join by creating a profile with preferences. The interested tenants will be selected in the order of the steps below, namely:
+
+1. With the registration, small deposit and verification.
+2. The order of registration determines the position on the rental list. Preferences, such as location, m2, number of people. 
+3. A set response time, then the proposal moves on to the next match. 
+
  
