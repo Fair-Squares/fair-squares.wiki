@@ -46,7 +46,7 @@ Bidding on a house does not take into account bids outside the blockchain. A bid
   - Not more than **X** investors as that would make decision-making over a house hard.  
 - Place a bid on-chain.
 
-Scenario's will be outlined in the feature issues.
+Scenario's will be outlined in the issue regarding this feature.
 
 ## Renting
 
@@ -54,6 +54,9 @@ Registering for a rental can be done via another interface. Tenants can join by 
 
 1. With the registration, small deposit and verification.
 2. The order of registration determines the position on the rental list. Preferences, such as location, m2, number of people. 
-3. A set response time, then the proposal moves on to the next match. 
+3. A set response time if the renter doesn't apply, then the proposal moves on to the next match. 
+
+
+
 
  
