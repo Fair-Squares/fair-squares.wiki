@@ -1,5 +1,3 @@
-# Fair Squares(FS) features 
-
 Exists of the required building blocks we have already seen with many other chains such as Kusama, but giving it other properties and flows.
 
 
@@ -45,6 +43,7 @@ Bidding on a house does not take into account bids outside the blockchain. A bid
   - **Diversity**: bigger investors are welcome, but we want the smaller investors need to fill up the spots too
   - Not more than **X** investors as that would make decision-making over a house hard.  
 - Place a bid on-chain.
+- All investors are listed as shareholders
 
 Scenario's will be outlined in the issue regarding this feature.
 
@@ -57,6 +56,10 @@ Registering for a rental can be done via another interface. Tenants can join by 
 3. A set response time if the renter doesn't apply, then the proposal moves on to the next match. 
 
 
-
+**Requirements:**
+- Set status on homes: available or occupied
+- Rental agreement date and price
+- Price get's deduced on investment + 3% annually return on rent. [to be decided by governance] on new contracts. 
+- Recurring payments for rent
 
  
