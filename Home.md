@@ -13,3 +13,5 @@ The FS core is the implementation of rental agreements and social co-investment 
 FS directly connects supply and demand of houses and renters and houses and investors. We remove the financial barrier because you invest in a home with several individuals until the target is met. In addition, it reduces transaction costs by replacing management and coordination of supply and demand within the FS platform. The hypothesis is that the rent of an average (free market) consumer home in the Netherlands of €1250 can be brought down to €850 with investors agreeing on social returns.
 
 On one side there are the investors that bond their capital to the platform and are willing to invest in new homes in a specific region. The other side there are the people that have, bypassing the middle-men for financing results in cheaper transaction costs and an end result in more affordable housing. 
+
+<img src="https://github.com/Fair-Squares/fair-squares/raw/master/assets/fs_works.jpeg" width="800">
